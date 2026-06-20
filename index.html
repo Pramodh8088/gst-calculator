@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GST Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>GST Calculator</h1>
+
+    <input type="number" id="amount" placeholder="Enter Amount">
+
+    <select id="gst">
+        <option value="5">5% GST</option>
+        <option value="12">12% GST</option>
+        <option value="18">18% GST</option>
+        <option value="28">28% GST</option>
+    </select>
+
+    <button onclick="calculateGST()">Calculate GST</button>
+
+    <button onclick="resetFields()">Reset</button>
+
+    <div id="result"></div>
+
+    <a href="https://digitalheroesco.com">
+        <button class="digital-btn">
+            Built for Digital Heroes
+        </button>
+    </a>
+
+    <div class="info">
+        <h3>PRAMODH H S</h3>
+        <p>pramodhhschandu@gmail.com</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
